@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#0b1b16"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#7bceb1" stroke-opacity=".35" stroke-dasharray="2 4"/>
+  <circle cx="32" cy="32" r="14" fill="none" stroke="#f7f5ef" stroke-opacity=".18"/>
+  <circle cx="49" cy="21" r="2.5" fill="#e0a274"/>
+  <text x="32" y="40" text-anchor="middle" fill="#f7f5ef" font-family="Georgia, serif" font-size="21" font-style="italic">NR</text>
+</svg>
